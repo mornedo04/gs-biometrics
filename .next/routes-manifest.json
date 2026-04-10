@@ -1,0 +1,285 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "pages",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/configurations/accounts/[id]",
+      "regex": "^/configurations/accounts/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/configurations/accounts/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/configurations/roles/[id]",
+      "regex": "^/configurations/roles/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/configurations/roles/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/departments/[id]",
+      "regex": "^/departments/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/departments/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/deviceGroups/[id]",
+      "regex": "^/deviceGroups/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/deviceGroups/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/devices/[id]",
+      "regex": "^/devices/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/devices/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/deviceTimeSlots/[id]",
+      "regex": "^/deviceTimeSlots/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/deviceTimeSlots/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/deviceTZGroups/[id]",
+      "regex": "^/deviceTZGroups/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/deviceTZGroups/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/employees/[id]",
+      "regex": "^/employees/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/employees/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/locations/[id]",
+      "regex": "^/locations/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/locations/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/about",
+      "regex": "^/about(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about(?:/)?$"
+    },
+    {
+      "page": "/api/config",
+      "regex": "^/api/config(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/config(?:/)?$"
+    },
+    {
+      "page": "/configurations/accounts",
+      "regex": "^/configurations/accounts(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/configurations/accounts(?:/)?$"
+    },
+    {
+      "page": "/configurations/roles",
+      "regex": "^/configurations/roles(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/configurations/roles(?:/)?$"
+    },
+    {
+      "page": "/dashboard",
+      "regex": "^/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard(?:/)?$"
+    },
+    {
+      "page": "/deleteUsers",
+      "regex": "^/deleteUsers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/deleteUsers(?:/)?$"
+    },
+    {
+      "page": "/departments",
+      "regex": "^/departments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/departments(?:/)?$"
+    },
+    {
+      "page": "/deviceCommands",
+      "regex": "^/deviceCommands(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/deviceCommands(?:/)?$"
+    },
+    {
+      "page": "/deviceGroups",
+      "regex": "^/deviceGroups(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/deviceGroups(?:/)?$"
+    },
+    {
+      "page": "/devices",
+      "regex": "^/devices(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/devices(?:/)?$"
+    },
+    {
+      "page": "/devices/viewUserInDevice",
+      "regex": "^/devices/viewUserInDevice(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/devices/viewUserInDevice(?:/)?$"
+    },
+    {
+      "page": "/deviceTimeSlots",
+      "regex": "^/deviceTimeSlots(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/deviceTimeSlots(?:/)?$"
+    },
+    {
+      "page": "/deviceTZGroups",
+      "regex": "^/deviceTZGroups(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/deviceTZGroups(?:/)?$"
+    },
+    {
+      "page": "/emailSetup",
+      "regex": "^/emailSetup(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/emailSetup(?:/)?$"
+    },
+    {
+      "page": "/employees",
+      "regex": "^/employees(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/employees(?:/)?$"
+    },
+    {
+      "page": "/failedLogRecords",
+      "regex": "^/failedLogRecords(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/failedLogRecords(?:/)?$"
+    },
+    {
+      "page": "/importLogs",
+      "regex": "^/importLogs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/importLogs(?:/)?$"
+    },
+    {
+      "page": "/liveMonitor",
+      "regex": "^/liveMonitor(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/liveMonitor(?:/)?$"
+    },
+    {
+      "page": "/locations",
+      "regex": "^/locations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/locations(?:/)?$"
+    },
+    {
+      "page": "/logRecords",
+      "regex": "^/logRecords(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/logRecords(?:/)?$"
+    },
+    {
+      "page": "/offlineLogs",
+      "regex": "^/offlineLogs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/offlineLogs(?:/)?$"
+    },
+    {
+      "page": "/onlineEnrollment",
+      "regex": "^/onlineEnrollment(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/onlineEnrollment(?:/)?$"
+    },
+    {
+      "page": "/operationLogs",
+      "regex": "^/operationLogs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/operationLogs(?:/)?$"
+    },
+    {
+      "page": "/registerUserByPhoto",
+      "regex": "^/registerUserByPhoto(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/registerUserByPhoto(?:/)?$"
+    },
+    {
+      "page": "/services",
+      "regex": "^/services(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/services(?:/)?$"
+    },
+    {
+      "page": "/setUserExpiration",
+      "regex": "^/setUserExpiration(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/setUserExpiration(?:/)?$"
+    },
+    {
+      "page": "/uploadUsers",
+      "regex": "^/uploadUsers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/uploadUsers(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}
